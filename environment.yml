@@ -1,0 +1,9 @@
+# conda env create -f environment.yml && conda activate droidbotx && pip install -e .
+name: droidbotx
+channels:
+  - conda-forge
+dependencies:
+  - python=3.7
+  - pip
+  - pip:
+      - -r requirements.txt

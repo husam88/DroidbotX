@@ -1,19 +1,17 @@
-# set up basic requirements for droidbot
+# DroidbotX: DroidBot (https://github.com/honeynet/droidbot) extended with a Gym environment and Q-learning exploration
 from setuptools import setup, find_packages, findall
 import os
 
 setup(
-    name='droidbot',
+    name='droidbotx',
     packages=find_packages(include=['droidbot', 'droidbot.adapter']),
     # this must be the same as the name above
-    version='1.0.2b4',
-    description='A lightweight UI-guided test input generator for Android.',
-    author='Yuanchun Li',
+    version='1.0.1',
+    description='Q-learning based GUI test generation for Android apps, built on DroidBot.',
+    author='Husam N. Yasin (DroidbotX); Yuanchun Li (original DroidBot)',
     license='MIT',
-    author_email='pkulyc@gmail.com',
-    url='https://github.com/honeynet/droidbot',  # use the URL to the github repo
-    download_url='https://github.com/honeynet/droidbot/tarball/1.0.2b4',
-    keywords=['testing', 'monkey', 'exerciser'],  # arbitrary keywords
+    url='https://github.com/husam88/DroidbotX',
+    keywords=['testing', 'android', 'gui-testing', 'reinforcement-learning', 'q-learning'],  # arbitrary keywords
     classifiers=[
         # How mature is this project? Common values are
         #   3 - Alpha
@@ -30,7 +28,7 @@ setup(
 
         # Specify the Python versions you support here. In particular, ensure
         # that you indicate whether you support Python 2, Python 3 or both.
-        'Programming Language :: Python',
+        'Programming Language :: Python :: 3.7',
     ],
     entry_points={
         'console_scripts': [
@@ -41,5 +39,8 @@ setup(
         'droidbot': [os.path.relpath(x, 'droidbot') for x in findall('droidbot/resources/')]
     },
     # androidviewclient doesnot support pip install, thus you should install it with easy_install
-    install_requires=['androguard>=3.4.0a1', 'networkx', 'Pillow'],
+    python_requires='>=3.6,<3.8',
+    # exact pinned versions are in requirements.txt
+    install_requires=['androguard>=3.4.0a1,<4', 'networkx', 'Pillow',
+                      'gym<0.22', 'stable-baselines>=2.10,<3', 'tensorflow>=1.15,<2', 'numpy'],
 )

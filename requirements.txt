@@ -1,0 +1,12 @@
+# Pinned environment for DroidbotX (Python 3.7; TensorFlow 1.15 has no wheels for 3.8+).
+# The original experiments ran on Python 3.6 with Stable-Baselines 2 / TensorFlow 1.x.
+# Install with:  pip install -r requirements.txt  &&  pip install -e .
+tensorflow==1.15.5
+protobuf==3.20.3        # newer protobuf breaks TensorFlow 1.15 imports
+stable-baselines==2.10.2
+gym==0.17.3
+numpy==1.18.5
+androguard==3.4.0a1
+networkx==2.5.1
+Pillow==8.4.0
+opencv-python==4.5.1.48 # only needed for the optional -cv mode

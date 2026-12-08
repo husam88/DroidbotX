@@ -61,3 +61,16 @@ _site
 Gemfile.lock
 .DS_Store
 documents
+
+# Local environments and editor/notebook files
+venv/
+.venv/
+*.swp
+.ipynb_checkpoints/
+
+# Outputs written by start_q_learning.py into the working directory
+q_function.npy
+transition_function.npy
+states.json
+!fdroid/*.npy
+!fdroid/states.json

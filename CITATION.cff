@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use DroidbotX, please cite the paper below."
+title: "DroidbotX"
+abstract: "Q-learning based GUI test generation for Android apps, built on DroidBot."
+type: software
+license: MIT
+repository-code: "https://github.com/husam88/DroidbotX"
+authors:
+  - family-names: Yasin
+    given-names: Husam N.
+  - family-names: Hamid
+    given-names: Siti Hafizah Ab
+  - family-names: Raja Yusof
+    given-names: Raja Jamilah
+keywords:
+  - android
+  - gui-testing
+  - test-generation
+  - reinforcement-learning
+  - q-learning
+preferred-citation:
+  type: article
+  title: "DroidbotX: Test Case Generation Tool for Android Applications Using Q-Learning"
+  authors:
+    - family-names: Yasin
+      given-names: Husam N.
+    - family-names: Hamid
+      given-names: Siti Hafizah Ab
+    - family-names: Raja Yusof
+      given-names: Raja Jamilah
+  journal: "Symmetry"
+  volume: 13
+  issue: 2
+  start: 310
+  year: 2021
+  doi: "10.3390/sym13020310"
+  url: "https://doi.org/10.3390/sym13020310"
